@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pick-a-pic"
+version = "0.1.0"
+description = "Sort a folder of photos into keep, discard and favourite"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["PySide6-Essentials", "pillow", "pillow-heif"]
+
+[project.scripts]
+pick-a-pic = "pickapic:main"
+
+[tool.setuptools]
+py-modules = ["pickapic"]
