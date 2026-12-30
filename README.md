@@ -5,13 +5,20 @@ Go through a folder of photos one at a time and sort them into `keep`, `discard`
 | Key | Button | Photo goes to |
 | --- | --- | --- |
 | ← | Discard | `discard/` |
-| ↑ | Favourite | `favourite/` |
+| ↑ | Favourite | `favourite/` and `keep/` |
 | → | Keep | `keep/` |
+| ↓ | Undo | back where it was |
 
-Ctrl+Z undoes the last choice and Ctrl+O opens another folder.
+**Favourites are saved twice:** the photo goes to `keep/` and a copy goes to `favourite/`, so
+`keep/` always has everything you wanted to keep.
 
-The three folders are created inside the one you open. Photos are only moved, never deleted
-or overwritten, so you can stop at any point and pick up later where you left off.
+Undo (also Ctrl+Z or Backspace) takes back your choices one by one, all the way to the
+start of the session. The buttons at the top right show the photos you have discarded,
+favourited and kept. Ctrl+O opens another folder.
+
+The three folders are created inside the one you open. Your photos are never deleted
+or overwritten (undoing a favourite only removes the extra copy), so you can stop at any point
+and pick up later where you left off.
 
 ## Install
 
